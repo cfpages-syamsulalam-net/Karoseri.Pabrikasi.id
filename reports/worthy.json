@@ -1,0 +1,470 @@
+{
+  "site": "https://karoseri.pabrikasi.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/bahan/aluminium/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/besi-baja/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/stainless-steel/",
+      "score": 90
+    },
+    {
+      "url": "/berita/",
+      "score": 91
+    },
+    {
+      "url": "/bus/big/",
+      "score": 90
+    },
+    {
+      "url": "/bus/double-decker/",
+      "score": 87
+    },
+    {
+      "url": "/bus/high-deck/",
+      "score": 90
+    },
+    {
+      "url": "/bus/",
+      "score": 90
+    },
+    {
+      "url": "/bus/medium/",
+      "score": 91
+    },
+    {
+      "url": "/bus/mini/",
+      "score": 90
+    },
+    {
+      "url": "/bus/pasang/ac/",
+      "score": 90
+    },
+    {
+      "url": "/bus/pasang/bagasi/",
+      "score": 90
+    },
+    {
+      "url": "/bus/pasang/emergency-door/",
+      "score": 90
+    },
+    {
+      "url": "/bus/pasang/kaca/",
+      "score": 90
+    },
+    {
+      "url": "/bus/pasang/kelistrikan/",
+      "score": 90
+    },
+    {
+      "url": "/bus/pasang/pintu/",
+      "score": 90
+    },
+    {
+      "url": "/bus/sleeper-bus/",
+      "score": 90
+    },
+    {
+      "url": "/bus/super-high-deck/",
+      "score": 90
+    },
+    {
+      "url": "/cdd/",
+      "score": 90
+    },
+    {
+      "url": "/desain-konsultasi/",
+      "score": 90
+    },
+    {
+      "url": "/engkel/",
+      "score": 90
+    },
+    {
+      "url": "/fuso/",
+      "score": 90
+    },
+    {
+      "url": "/hino/",
+      "score": 90
+    },
+    {
+      "url": "/",
+      "score": 90
+    },
+    {
+      "url": "/isuzu/",
+      "score": 90
+    },
+    {
+      "url": "/jasa-desain-perencanaan-karoseri-kendaraan/",
+      "score": 87
+    },
+    {
+      "url": "/jasa/body-repair/",
+      "score": 90
+    },
+    {
+      "url": "/jasa/double-cabin/",
+      "score": 90
+    },
+    {
+      "url": "/jasa/hydraulic-repair/",
+      "score": 90
+    },
+    {
+      "url": "/jasa/",
+      "score": 90
+    },
+    {
+      "url": "/jasa/modifikasi/",
+      "score": 90
+    },
+    {
+      "url": "/jasa/repair-box/",
+      "score": 90
+    },
+    {
+      "url": "/karoseri-kendaraan/",
+      "score": 90
+    },
+    {
+      "url": "/konsultasi-spesifikasi/",
+      "score": 87
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 94
+    },
+    {
+      "url": "/legalitas-support/",
+      "score": 90
+    },
+    {
+      "url": "/legalitas-support/penyesuaian-dokumen-kendaraan/",
+      "score": 90
+    },
+    {
+      "url": "/legalitas-support/srut/",
+      "score": 94
+    },
+    {
+      "url": "/legalitas-support/surat-uji-mutu/",
+      "score": 90
+    },
+    {
+      "url": "/legalitas-support/sut/",
+      "score": 90
+    },
+    {
+      "url": "/legalitas-support/uji-kir/",
+      "score": 90
+    },
+    {
+      "url": "/mobil-jenazah/",
+      "score": 87
+    },
+    {
+      "url": "/mobil-patroli/",
+      "score": 87
+    },
+    {
+      "url": "/mobil-toilet/",
+      "score": 87
+    },
+    {
+      "url": "/mobil/apv/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/carry/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/food-truck/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/grand-max/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/hiace/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/innova/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/klinik/",
+      "score": 87
+    },
+    {
+      "url": "/mobil/l300/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/laboratorium/",
+      "score": 87
+    },
+    {
+      "url": "/mobil/pelayanan/",
+      "score": 87
+    },
+    {
+      "url": "/mobil/perpustakaan/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/sim-keliling/",
+      "score": 90
+    },
+    {
+      "url": "/mobil/toko/",
+      "score": 90
+    },
+    {
+      "url": "/pick-up/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/trailer/",
+      "score": 90
+    },
+    {
+      "url": "/tronton/",
+      "score": 87
+    },
+    {
+      "url": "/truk/angkutan/car-carrier/",
+      "score": 90
+    },
+    {
+      "url": "/truk/angkutan/carrier/",
+      "score": 87
+    },
+    {
+      "url": "/truk/angkutan/motor-carrier/",
+      "score": 94
+    },
+    {
+      "url": "/truk/angkutan/self-loader/",
+      "score": 90
+    },
+    {
+      "url": "/truk/angkutan/towing/",
+      "score": 90
+    },
+    {
+      "url": "/truk/arm-roll/",
+      "score": 91
+    },
+    {
+      "url": "/truk/bak/3-way/",
+      "score": 90
+    },
+    {
+      "url": "/truk/bak/aluminium/",
+      "score": 90
+    },
+    {
+      "url": "/truk/bak/besi/",
+      "score": 90
+    },
+    {
+      "url": "/truk/bak/crane/",
+      "score": 94
+    },
+    {
+      "url": "/truk/bak/dropside/",
+      "score": 94
+    },
+    {
+      "url": "/truk/bak/flat-deck/",
+      "score": 94
+    },
+    {
+      "url": "/truk/bak/kayu/",
+      "score": 87
+    },
+    {
+      "url": "/truk/bak/los/",
+      "score": 94
+    },
+    {
+      "url": "/truk/box/aluminium/",
+      "score": 90
+    },
+    {
+      "url": "/truk/box/ayam/",
+      "score": 90
+    },
+    {
+      "url": "/truk/box/besi/",
+      "score": 90
+    },
+    {
+      "url": "/truk/box/freezer/",
+      "score": 90
+    },
+    {
+      "url": "/truk/box/gandeng/",
+      "score": 90
+    },
+    {
+      "url": "/truk/box/moko/",
+      "score": 90
+    },
+    {
+      "url": "/truk/box/pendingin/",
+      "score": 90
+    },
+    {
+      "url": "/truk/box/wing/",
+      "score": 90
+    },
+    {
+      "url": "/truk/compactor/",
+      "score": 94
+    },
+    {
+      "url": "/truk/crane/",
+      "score": 90
+    },
+    {
+      "url": "/truk/custom/",
+      "score": 90
+    },
+    {
+      "url": "/truk/dump/heavy-duty/",
+      "score": 90
+    },
+    {
+      "url": "/truk/dump/hydraulic/",
+      "score": 90
+    },
+    {
+      "url": "/truk/dump/",
+      "score": 94
+    },
+    {
+      "url": "/truk/dump/three-way/",
+      "score": 94
+    },
+    {
+      "url": "/truk/fuel/",
+      "score": 90
+    },
+    {
+      "url": "/truk/",
+      "score": 90
+    },
+    {
+      "url": "/truk/lube/",
+      "score": 87
+    },
+    {
+      "url": "/truk/manhauler-custom/",
+      "score": 87
+    },
+    {
+      "url": "/truk/manhauler-mining/",
+      "score": 87
+    },
+    {
+      "url": "/truk/manhauler-terpal/",
+      "score": 87
+    },
+    {
+      "url": "/truk/mini-double-cabin-manhauler/",
+      "score": 90
+    },
+    {
+      "url": "/truk/sampah/",
+      "score": 90
+    },
+    {
+      "url": "/truk/skylift/",
+      "score": 94
+    },
+    {
+      "url": "/truk/tangki/air/",
+      "score": 91
+    },
+    {
+      "url": "/truk/tangki/bbm/",
+      "score": 94
+    },
+    {
+      "url": "/truk/tangki/chemical/",
+      "score": 90
+    },
+    {
+      "url": "/truk/tangki/cpo/",
+      "score": 90
+    },
+    {
+      "url": "/truk/tangki/limbah/",
+      "score": 91
+    },
+    {
+      "url": "/truk/tangki/solar/",
+      "score": 94
+    },
+    {
+      "url": "/truk/tangki/stainless/",
+      "score": 87
+    },
+    {
+      "url": "/truk/tangki/vacuum/",
+      "score": 90
+    },
+    {
+      "url": "/truk/trailer/",
+      "score": 90
+    },
+    {
+      "url": "/truk/trailer/logging/",
+      "score": 90
+    },
+    {
+      "url": "/truk/trailer/lowbed/",
+      "score": 90
+    },
+    {
+      "url": "/truk/trailer/lpt/",
+      "score": 90
+    },
+    {
+      "url": "/truk/trailer/semi/",
+      "score": 90
+    },
+    {
+      "url": "/truk/water-sprayer/",
+      "score": 91
+    },
+    {
+      "url": "/truk/water/",
+      "score": 91
+    }
+  ]
+}

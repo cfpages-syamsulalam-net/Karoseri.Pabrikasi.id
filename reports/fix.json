@@ -1,0 +1,229 @@
+{
+  "site": "https://karoseri.pabrikasi.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/404",
+      "score": 48,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/author/admin/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/evelinaquinta/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/lixusicava6312/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/syamsul-alam/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/bus/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/cdd/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/engkel/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/mobil/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/pick-up/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/trailer/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/tronton/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/truk/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/elementor-hf/footer-website/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/form/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/form/simple-contact-form/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/page-generator-pro/title/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
